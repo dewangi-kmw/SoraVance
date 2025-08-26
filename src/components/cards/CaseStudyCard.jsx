@@ -5,13 +5,13 @@ import AnimatedText from '../AnimatedText'
 
 const CaseStudyCard = () => {
   return (
-    <div className='border-2 border-white rounded-2xl xl:rounded-4xl p-3'>
+    <div className='border-2 border-white rounded-2xl lg:rounded-4xl p-3'>
 
-        <div className='flex flex-col xl:flex-row gap-3'>
+        <div className='flex flex-col lg:flex-row gap-3'>
 
-            <div className='flex flex-col gap-5 xl:w-3/5 p-3'>
+            <div className='flex flex-col justify-around gap-5 lg:w-3/5 p-3'>
             {/* Heading */}
-                <div className='text-lg xl:text-3xl font-medium xl:w-5/6'>
+                <div className='text-lg lg:text-3xl font-medium xl:w-5/6'>
                 From Uncertainty to Alignment: A Japan–India Life Sciences Success
                 </div>
 
@@ -30,17 +30,17 @@ const CaseStudyCard = () => {
                 </div>
                       </AnimatedText>
 
-                <div className='hidden xl:flex'>
+                <div className='hidden lg:flex'>
                     <FilledButton text={"More Client Stories Coming Soon"}/>
                 </div>
 
             </div>
 
-            <div className='xl:w-2/5'>
+            <div className='lg:w-2/5'>
             <img src={"/assets/case-study-1.png"} alt="case-study" className='w-full h-full rounded-4xl object-center'/>
         </div>
 
-        <div className='xl:hidden mx-auto'>
+        <div className='lg:hidden mx-auto'>
                     <FilledButton text={"More Client Stories Coming Soon"}/>
                 </div>
 

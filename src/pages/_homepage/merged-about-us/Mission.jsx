@@ -53,10 +53,10 @@ import AccordionItem from "@/components/AccordionItem";
 
 const Mission = () => {
   return (
-    <div className="h-full bg-[url('/assets/bg-gradient.png')] bg-cover bg-center bg-fixed text-white content-container">
-      <div className="flex flex-col gap-8 xl:w-8/12 items-start mx-auto">
+    <div className="h-full bg-[url('/assets/bg-gradient.png')] bg-cover bg-center bg-fixed text-white content-container py-10">
+      <div className="flex flex-col gap-8 lg:w-8/12 items-start mx-auto">
         {/* Section Title */}
-        <div className="text-2xl xl:text-5xl pb-5 xl:pb-20 border-b-4 border-white w-full">
+        <div className="text-2xl lg:text-5xl pb-5 lg:pb-10 xl:pb-20 border-b-4 border-white w-full">
           Mission, Vision & Values
         </div>
 

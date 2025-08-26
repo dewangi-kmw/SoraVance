@@ -8,14 +8,14 @@ const Header = () => {
   return (
     <>
       {/* Desktop Header */}
-      <div className="hidden xl:flex justify-between p-5 text-white w-full">
+      <div className="hidden lg:flex justify-between items-center p-5 text-white w-full">
         {/* Logo */}
         <div>
-          <Image width={200} height={20} src="/assets/logo.png" alt="logo" />
+          <img className="h-8 xl:h-10 w-full" src="/assets/logo.png" alt="logo" />
         </div>
 
         {/* Navigators */}
-        <div className="flex gap-10 items-center text-sm font-semibold">
+        <div className="flex gap-8 xl:gap-10 items-center text-sm font-semibold">
           <div>About Us</div>
           <div>Services</div>
           <div>Sectors & Corridors</div>
@@ -31,7 +31,7 @@ const Header = () => {
       </div>
 
       {/* Mobile Header */}
-      <div className="xl:hidden flex justify-between items-center p-5 w-full text-white">
+      <div className="lg:hidden flex justify-between items-center p-5 w-full text-white">
         {/* Logo */}
         <div>
           <Image width={150} height={20} src="/assets/logo.png" alt="logo" />
